@@ -468,7 +468,6 @@ def save_mangohud_chart(records, output_dir):
         ax.axvline(float(row["low_0_1pct"]), color="#35260f", label=("0.1%" if i == 0 else None), **kwargs)
         ax.axvline(float(row["low_1pct"]), color="#6E4503", label=("1%" if i == 0 else None), **kwargs)
         ax.axvline(float(row["p50_fps"]), color="#0967BA", label=("50%" if i == 0 else None), **kwargs)
-        ax.axvline(float(row["avg_fps"]), color="#003A6E", label=("Average" if i == 0 else None), **kwargs)
 
     for spine in ["left", "right", "bottom", "top"]:
         ax.spines[spine].set_color("#e8e6e3")
