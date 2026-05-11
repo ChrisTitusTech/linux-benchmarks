@@ -1,0 +1,56 @@
+name: Benchmark report
+description: Share a MangoHud plus Phoronix benchmark session.
+title: "[benchmark] "
+labels:
+  - benchmark
+body:
+  - type: input
+    id: benchmark_name
+    attributes:
+      label: Benchmark name
+      description: Game or workload name.
+      placeholder: Counter-Strike 2
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware
+      description: CPU, GPU, RAM.
+      placeholder: Ryzen 7 7800X3D, Radeon RX 7900 XTX, 32 GB DDR5
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Software stack
+      description: Distro, kernel, driver, desktop session.
+      placeholder: Fedora 42, kernel 6.14.x, Mesa 25.x, Wayland
+    validations:
+      required: true
+  - type: textarea
+    id: methodology
+    attributes:
+      label: Benchmark method
+      description: Include preset, resolution, upscaling, frame cap, and run count.
+      placeholder: 1080p low preset, no upscaling, 3 MangoHud runs, one matching PTS CSV export.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Attached files
+      description: List the CSV and PNG files generated in the shared output folder.
+      placeholder: |
+        CounterStrike2_2026-05-11_19-30-10.csv
+        CounterStrike2_2026-05-11_19-35-42.csv
+        phoronix-cs2.csv
+        mangohud_bar_chart.png
+        phoronix-cs2_avg_fps_bar_chart.png
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Add anything unusual that may affect reproducibility.
