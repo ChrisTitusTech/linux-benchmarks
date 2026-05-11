@@ -21,6 +21,17 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Sample MangoHud config
+
+A ready-to-edit sample config is included in [MangoHud.conf.example](MangoHud.conf.example).
+
+Copy it into your MangoHud config directory and change `output_folder` to your benchmark session folder:
+
+```bash
+mkdir -p ~/.config/MangoHud
+cp MangoHud.conf.example ~/.config/MangoHud/MangoHud.conf
+```
+
 ## Simplified benchmark flow
 
 Create one folder per benchmark session and keep every CSV for that session together.
@@ -41,6 +52,8 @@ mangohud %command%
 ```
 
 If you use a config file instead, set `output_folder=/absolute/path/to/results/...` there and toggle logging during the run.
+
+The included sample config already contains the required logging options; you only need to update `output_folder`.
 
 ### 2. Export the matching Phoronix result CSV into the same folder
 
